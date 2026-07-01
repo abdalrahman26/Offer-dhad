@@ -1,0 +1,1053 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شريك نجاح مركز ضاد - العرض الفني والمالي المتكامل</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Tajawal', 'sans-serif'],
+                        serif: ['Amiri', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#030712',
+                            deepBlue: '#0b192c',
+                            blue: '#1e3e62',
+                            gold: '#ffd700',
+                            accentGold: '#f59e0b',
+                            lightBlue: '#38bdf8',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts (Tajawal & Amiri) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Custom Keyframe Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(2deg); }
+        }
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 0.2; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(1.05); }
+        }
+        @keyframes subtleBg {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        .glow-bg {
+            animation: pulseGlow 8s ease-in-out infinite;
+        }
+        .gradient-mesh {
+            background: linear-gradient(-45deg, #020617, #0b192c, #1e3e62, #020617);
+            background-size: 400% 400%;
+            animation: subtleBg 15s ease infinite;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b192c;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e3e62;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f59e0b;
+        }
+        /* Reveal animation styles */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="gradient-mesh text-slate-100 font-sans overflow-x-hidden relative selection:bg-amber-500 selection:text-slate-950">
+
+    <!-- Glowing Background Orbs -->
+    <div class="absolute top-20 left-10 w-96 h-96 rounded-full bg-brand-lightBlue/10 blur-[120px] glow-bg pointer-events-none"></div>
+    <div class="absolute top-1/3 right-10 w-[500px] h-[500px] rounded-full bg-brand-accentGold/5 blur-[150px] glow-bg pointer-events-none" style="animation-delay: -3s;"></div>
+    <div class="absolute bottom-40 left-1/4 w-[400px] h-[400px] rounded-full bg-indigo-500/10 blur-[130px] glow-bg pointer-events-none" style="animation-delay: -5s;"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-brand-deepBlue/80 border-b border-white/5 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3 space-x-reverse">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500 to-amber-300 flex items-center justify-center shadow-lg shadow-amber-500/20">
+                    <span class="font-serif text-2xl font-bold text-slate-950">ض</span>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-300">مركز ضاد</h1>
+                    <p class="text-[10px] text-amber-400 font-medium">الأصالة برؤية رقمية معاصرة</p>
+                </div>
+            </div>
+            
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center space-x-8 space-x-reverse text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-amber-400 transition-colors">عني</a>
+                <a href="#marketing" class="hover:text-amber-400 transition-colors">الخطة التسويقية</a>
+                <a href="#social" class="hover:text-amber-400 transition-colors">السوشيال ميديا</a>
+                <a href="#ads" class="hover:text-amber-400 transition-colors">الإعلانات الممولة</a>
+                <a href="#kpi" class="hover:text-amber-400 transition-colors">التقارير</a>
+                <a href="#pricing" class="hover:text-amber-400 transition-colors text-amber-400">العرض المالي</a>
+            </nav>
+
+            <div>
+                <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 bg-gradient-to-l from-amber-500 to-amber-400 text-slate-950 font-bold py-2.5 rounded-lg hover:shadow-lg hover:shadow-amber-500/20 hover:scale-105 transition duration-300 text-sm">
+                    <i class="fa-solid fa-comments"></i>
+                    تواصل معي فوراً
+                </a>
+                <button id="mobile-menu-btn" class="md:hidden text-2xl text-slate-300 hover:text-amber-400 focus:outline-none">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-deepBlue border-b border-white/5 py-4 px-6 space-y-3">
+            <a href="#about" class="block text-slate-300 hover:text-amber-400 text-sm">عني</a>
+            <a href="#marketing" class="block text-slate-300 hover:text-amber-400 text-sm">الخطة التسويقية</a>
+            <a href="#social" class="block text-slate-300 hover:text-amber-400 text-sm">السوشيال ميديا</a>
+            <a href="#ads" class="block text-slate-300 hover:text-amber-400 text-sm">الإعلانات الممولة</a>
+            <a href="#kpi" class="block text-slate-300 hover:text-amber-400 text-sm">التقارير</a>
+            <a href="#pricing" class="block text-amber-400 hover:text-amber-300 text-sm font-bold">العرض المالي</a>
+            <a href="#contact" class="block w-full text-center bg-amber-500 text-slate-950 font-bold py-2 rounded-md text-sm">تواصل معي فوراً</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[90vh] flex items-center py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left Side (Text Pitch) -->
+            <div class="lg:col-span-7 space-y-8 text-right order-2 lg:order-1">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-amber-400 font-medium">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                    جاهز للإطلاق الفوري في الشيخ زايد والسادس من أكتوبر
+                </div>
+                
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight text-white">
+                    رؤية تسويقية <span class="bg-clip-text text-transparent bg-gradient-to-r from-amber-400 to-yellow-500 font-serif font-semibold">بأصالة إسلامية</span> لتأسيس ريادة مركز ضاد
+                </h1>
+
+                <p class="text-lg text-slate-300 leading-relaxed max-w-2xl">
+                    أهلاً بك أستاذ أحمد. يسرني أن أضع بين يديك هذا العرض الفني والمالي المتكامل كشريك نجاح مكرّس لخدمة أهدافكم، مستلهماً أصالة علوم الدين وحداثة أساليب التسويق الرقمي لبناء صرح يشار إليه بالبنان في قلب أكتوبر والشيخ زايد.
+                </p>
+
+                <!-- Badges of Strength -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4">
+                    <div class="p-4 rounded-xl bg-white/5 border border-white/5 flex flex-col justify-center items-center text-center">
+                        <span class="text-3xl text-amber-400 mb-2"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <span class="text-xs text-slate-400">خلفية أكاديمية</span>
+                        <span class="text-sm font-bold text-slate-200 mt-1">أصول الدين</span>
+                    </div>
+                    <div class="p-4 rounded-xl bg-white/5 border border-white/5 flex flex-col justify-center items-center text-center">
+                        <span class="text-3xl text-amber-400 mb-2"><i class="fa-solid fa-chart-line"></i></span>
+                        <span class="text-xs text-slate-400">مبيعات محققة للبرامج</span>
+                        <span class="text-sm font-bold text-emerald-400 mt-1">+1.5M جنيه</span>
+                    </div>
+                    <div class="p-4 rounded-xl bg-white/5 border border-white/5 flex flex-col justify-center items-center text-center col-span-2 sm:col-span-1">
+                        <span class="text-3xl text-amber-400 mb-2"><i class="fa-solid fa-location-dot"></i></span>
+                        <span class="text-xs text-slate-400">النطاق الجغرافي</span>
+                        <span class="text-sm font-bold text-slate-200 mt-1">الشيخ زايد / 6 أكتوبر</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                    <a href="#pricing" class="px-8 py-4 bg-gradient-to-l from-amber-500 to-amber-400 hover:from-amber-400 hover:to-amber-300 text-slate-950 font-extrabold rounded-xl shadow-lg shadow-amber-500/20 hover:scale-[1.02] transition duration-300 text-center">
+                        استعراض العرض المالي والباقات
+                    </a>
+                    <a href="#marketing" class="px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 text-white font-bold rounded-xl transition duration-300 text-center">
+                        اكتشف الخطة الفنية
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side (Visual Badge & Key Concept Illustration) -->
+            <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center">
+                <div class="relative w-72 h-72 sm:w-96 sm:h-96 flex items-center justify-center animate-float">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-brand-accentGold/20 to-brand-lightBlue/15 rounded-full blur-3xl opacity-60"></div>
+                    
+                    <!-- Core Emblem Card -->
+                    <div class="relative w-64 h-64 sm:w-80 sm:h-80 bg-brand-deepBlue/80 backdrop-blur-xl border border-white/10 rounded-3xl p-6 flex flex-col justify-between shadow-2xl overflow-hidden group">
+                        <div class="absolute -right-10 -top-10 text-slate-800/10 text-9xl font-serif pointer-events-none select-none">ض</div>
+                        
+                        <div class="flex justify-between items-start">
+                            <span class="text-xs tracking-wider text-amber-400 uppercase font-bold">ملخص العرض</span>
+                            <div class="w-3 h-3 rounded-full bg-emerald-500"></div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="text-5xl font-serif font-bold text-amber-400">ضاد</div>
+                            <h3 class="text-lg font-bold text-white leading-snug">
+                                دمج الأصالة التعليمية بالاستراتيجيات التسويقية الحديثة
+                            </h3>
+                            <p class="text-xs text-slate-400">
+                                استراتيجية تسويقية متكاملة تضمن الانتشار السريع وبناء مجتمع مخلص للمركز.
+                            </p>
+                        </div>
+
+                        <div class="border-t border-white/10 pt-4 flex items-center justify-between text-xs text-slate-400">
+                            <span>العرض الفني والمالي</span>
+                            <span>2026/2027</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Section: About & Synergy -->
+    <section id="about" class="py-24 px-4 sm:px-6 lg:px-8 bg-slate-950/40 border-y border-white/5 reveal">
+        <div class="max-w-5xl mx-auto text-right">
+            <h2 class="text-xs font-bold text-amber-400 tracking-wider uppercase mb-3">التوافق الإستراتيجي</h2>
+            <h3 class="text-3xl sm:text-4xl font-extrabold text-white mb-8">لماذا أنا الشريك المثالي لإطلاق مركز ضاد؟</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-6 text-slate-300 leading-relaxed text-base">
+                    <p>
+                        أولاً وقبل كل شيء، بصفتي خريجاً ومتخصصاً أكاديمياً ذو خلفية عميقة في <span class="text-amber-400 font-bold">أصول الدين</span>، فإنني أستوعب بعمق القيم الأساسية، المعاني السامية، والرسالة الراقية التي يسعى "مركز ضاد" لتقديمها. هذا يعني أنني لا أكتب مجرد نصوص تسويقية؛ بل أصيغ نصوصاً نابضة بالروح الإسلامية والأصالة اللغوية.
+                    </p>
+                    <p>
+                        ثانياً، مهاراتي الاحترافية في إدارة الحملات والتسويق الرقمي في <span class="text-amber-400 font-bold">القطاع التعليمي</span> تحديداً، تمكنني من تطبيق نموذج قمع المبيعات المجرب، وجذب الشرائح المستهدفة وتحويلهم لعملاء دائمين بأقل تكلفة ممكنة.
+                    </p>
+                    <div class="p-4 bg-brand-blue/30 border-r-4 border-amber-500 rounded-l-xl text-slate-200">
+                        <span class="font-bold">القرب الجغرافي:</span> تواجدي بالقرب منكم في 6 أكتوبر يمنحنا مرونة الاجتماعات المباشرة ومتابعة الإطلاق عن كثب لتسريع اتخاذ القرارات.
+                    </div>
+                </div>
+                
+                <div class="relative bg-brand-deepBlue/50 border border-white/10 p-8 rounded-2xl space-y-6">
+                    <h4 class="text-lg font-bold text-amber-400">التوليفة السحرية لنمو المركز</h4>
+                    <ul class="space-y-4 text-sm text-slate-300">
+                        <li class="flex items-start gap-3">
+                            <span class="text-amber-400 mt-1"><i class="fa-solid fa-circle-check"></i></span>
+                            <span><strong>فهم عميق للمحتوى والرسالة:</strong> التلاوة الصحيحة، واللغة العربية السليمة ليست غريبة عليّ، بل هي جزء من تخصصي العلمي.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-amber-400 mt-1"><i class="fa-solid fa-circle-check"></i></span>
+                            <span><strong>خبرة إعلانية تتجاوز 1.5 مليون جنيه مبيعات:</strong> تطبيق مباشر لاستراتيجيات مجربة ناجحة.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-amber-400 mt-1"><i class="fa-solid fa-circle-check"></i></span>
+                            <span><strong>استهداف جغرافي وديموغرافي دقيق:</strong> معرفة تامة بنوعية أولياء الأمور وقدراتهم في الشيخ زايد والمحيط السكني.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Marketing Plan -->
+    <section id="marketing" class="py-24 px-4 sm:px-6 lg:px-8 reveal">
+        <div class="max-w-7xl mx-auto text-right">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold text-amber-400 tracking-wider uppercase">أولاً</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">الخطة التسويقية الإستراتيجية</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto mt-4 text-sm sm:text-base">سنعمل عبر نموذج قمع تسويقي متكامل (Funnel) يجذب الاهتمام ويحوله إلى رغبة ثم تسجيل حقيقي بمركز ضاد.</p>
+            </div>
+
+            <!-- Funnel Graphic -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 relative">
+                
+                <!-- Step 1 -->
+                <div class="bg-gradient-to-b from-brand-deepBlue to-brand-blue/30 border border-white/5 hover:border-amber-500/30 rounded-2xl p-6 space-y-4 transition duration-300 relative group">
+                    <div class="absolute -top-5 right-6 w-10 h-10 rounded-full bg-slate-800 border-2 border-amber-500 flex items-center justify-center font-bold text-amber-400 text-lg">١</div>
+                    <div class="text-3xl text-amber-400 pt-2"><i class="fa-solid fa-compass-drafting"></i></div>
+                    <h3 class="text-xl font-bold text-white">الرؤية والتشويق</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        إطلاق حملات تشويقية (Teaser) تبرز دمج الأصالة بالأساليب الحديثة. استعراض الهوية البصرية الرصينة قبل الافتتاح الرسمي لجذب الأنظار.
+                    </p>
+                    <span class="text-xs font-bold text-amber-400/80 block pt-2">الهدف: إثارة الفضول والترقب</span>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-gradient-to-b from-brand-deepBlue to-brand-blue/30 border border-white/5 hover:border-amber-500/30 rounded-2xl p-6 space-y-4 transition duration-300 relative group">
+                    <div class="absolute -top-5 right-6 w-10 h-10 rounded-full bg-slate-800 border-2 border-amber-500 flex items-center justify-center font-bold text-amber-400 text-lg">٢</div>
+                    <div class="text-3xl text-amber-400 pt-2"><i class="fa-solid fa-bullhorn"></i></div>
+                    <h3 class="text-xl font-bold text-white">بناء الوعي والترسيخ</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        تقديم محتوى تثقيفي وتعليمي مجاني (مثال: تصحيح أخطاء التلاوة الشائعة، وجماليات لغتنا الشريفة) لبناء سلطة معرفية للمركز كمرجع موثوق.
+                    </p>
+                    <span class="text-xs font-bold text-amber-400/80 block pt-2">الهدف: الثقة والمصداقية كمرجع</span>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-gradient-to-b from-brand-deepBlue to-brand-blue/30 border border-white/5 hover:border-amber-500/30 rounded-2xl p-6 space-y-4 transition duration-300 relative group">
+                    <div class="absolute -top-5 right-6 w-10 h-10 rounded-full bg-slate-800 border-2 border-amber-500 flex items-center justify-center font-bold text-amber-400 text-lg">٣</div>
+                    <div class="text-3xl text-amber-400 pt-2"><i class="fa-solid fa-fish-fins"></i></div>
+                    <h3 class="text-xl font-bold text-white">صنارة الجذب (Hook)</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        استثمار "البرنامج الصيفي" كحاجة فورية وعاجلة للآباء حالياً. استغلال هذا البرنامج لبناء جسور الثقة مع أولياء الأمور قبل بيع البرامج الأطول.
+                    </p>
+                    <span class="text-xs font-bold text-amber-400/80 block pt-2">الهدف: تلبية الاحتياج الفوري</span>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-gradient-to-b from-brand-deepBlue to-brand-blue/30 border border-white/5 hover:border-amber-500/30 rounded-2xl p-6 space-y-4 transition duration-300 relative group">
+                    <div class="absolute -top-5 right-6 w-10 h-10 rounded-full bg-slate-800 border-2 border-amber-500 flex items-center justify-center font-bold text-amber-400 text-lg">٤</div>
+                    <div class="text-3xl text-amber-400 pt-2"><i class="fa-solid fa-retweet"></i></div>
+                    <h3 class="text-xl font-bold text-white">التحويل والبيع الارتدادي</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        تحويل طلاب البرنامج الصيفي إلى برامج التحفيظ الطويلة الأمد والدورات المتكاملة في اللغة العربية والشرعية عبر قنوات التواصل المباشرة والخصومات الحصرية.
+                    </p>
+                    <span class="text-xs font-bold text-amber-400/80 block pt-2">الهدف: استدامة التسجيل والنمو</span>
+                </div>
+
+            </div>
+
+            <!-- Targeted Channels Grid -->
+            <div class="mt-12 p-8 rounded-2xl bg-white/5 border border-white/10">
+                <h4 class="text-lg font-bold text-white mb-6 flex items-center gap-2">
+                    <i class="fa-solid fa-share-nodes text-amber-400"></i> القنوات المعتمدة ونطاق الاستهداف
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="flex items-start gap-4">
+                        <span class="text-3xl text-[#1877F2]"><i class="fa-brands fa-facebook"></i></span>
+                        <div>
+                            <h5 class="font-bold text-white">Facebook Ads</h5>
+                            <p class="text-xs text-slate-400 mt-1">المنصة الرئيسية لاستهداف أولياء الأمور وصناع القرار بدقة عالية جغرافياً وسلوكياً.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="text-3xl text-[#E1306C]"><i class="fa-brands fa-instagram"></i></span>
+                        <div>
+                            <h5 class="font-bold text-white">Instagram Content</h5>
+                            <p class="text-xs text-slate-400 mt-1">إظهار جماليات البيئة التعليمية داخل المركز، مقتطفات مريحة وتفاعلية للطلاب والمحفظين.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="text-3xl text-[#010101]"><i class="fa-brands fa-tiktok"></i></span>
+                        <div>
+                            <h5 class="font-bold text-white">TikTok (Organic)</h5>
+                            <p class="text-xs text-slate-400 mt-1">الانتشار العضوي الفيروسي السريع باستخدام الفيديوهات القصيرة (Reels & Shorts) المتميزة بقيمتها العالية.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Social Media Management -->
+    <section id="social" class="py-24 px-4 sm:px-6 lg:px-8 bg-brand-deepBlue/50 border-y border-white/5 reveal">
+        <div class="max-w-7xl mx-auto text-right">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold text-amber-400 tracking-wider uppercase">ثانياً</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">إدارة السوشيال ميديا باحترافية</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto mt-4 text-sm sm:text-base">التركيز المنصب على الجدولة الدقيقة والنشر الممنهج لبناء هوية رقمية متفاعلة ودائمة النشاط.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- Social Media Metrics Dashboard Card -->
+                <div class="lg:col-span-5 bg-gradient-to-tr from-brand-deepBlue to-brand-blue border border-white/10 rounded-3xl p-8 relative overflow-hidden shadow-xl">
+                    <div class="absolute -left-10 -bottom-10 text-white/5 text-[200px] font-bold select-none"><i class="fa-solid fa-calendar-days"></i></div>
+                    
+                    <h3 class="text-lg font-bold text-amber-400 mb-6 flex items-center gap-2">
+                        <i class="fa-regular fa-calendar-check"></i> خطة النشر والإنتاج الشهرية
+                    </h3>
+
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center border-b border-white/5 pb-4">
+                            <span class="text-slate-300">عدد منشورات التصميمات (Posts)</span>
+                            <span class="text-2xl font-black text-white">12 - 15 <span class="text-xs text-slate-400">منشور</span></span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-white/5 pb-4">
+                            <span class="text-slate-300">مقاطع الفيديو القصيرة (Reels)</span>
+                            <span class="text-2xl font-black text-amber-400">8 - 10 <span class="text-xs text-slate-400">فيديو</span></span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-white/5 pb-4">
+                            <span class="text-slate-300">القصص التفاعلية (Stories)</span>
+                            <span class="text-2xl font-black text-white">20 - 30 <span class="text-xs text-slate-400">قصة</span></span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-300">جدولة وتخطيط مسبق (Calendar)</span>
+                            <span class="text-xs px-3 py-1 bg-emerald-500/20 text-emerald-400 rounded-full font-bold">معتمد شهرياً</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Details List -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="p-6 bg-white/5 border border-white/5 rounded-2xl flex items-start gap-4 hover:bg-white/10 transition">
+                        <span class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-pen-nib"></i></span>
+                        <div>
+                            <h4 class="text-lg font-bold text-white">كتابة المحتوى الإعلاني والتثقيفي (Copywriting)</h4>
+                            <p class="text-sm text-slate-400 mt-2">صياغة نصوص تدمج بذكاء بين الأسلوب الإسلامي الوقور والجذب التسويقي المقنع، موجهة خصيصاً لأولياء الأمور لتشجيعهم على اتخاذ خطوة التواصل.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/5 rounded-2xl flex items-start gap-4 hover:bg-white/10 transition">
+                        <span class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-calendar-week"></i></span>
+                        <div>
+                            <h4 class="text-lg font-bold text-white">تقويم محتوى شهري منظم (Content Calendar)</h4>
+                            <p class="text-sm text-slate-400 mt-2">نقدم لك خطة كاملة بالمحتوى والمواعيد لاعتمادها مسبقاً قبل بداية الشهر، لتبدأ عملية الجدولة التلقائية الممنهجة دون قلق أو انقطاع.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/5 rounded-2xl flex items-start gap-4 hover:bg-white/10 transition">
+                        <span class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-clapperboard"></i></span>
+                        <div>
+                            <h4 class="text-lg font-bold text-white">الريلز (Reels) كعمود فقري للانتشار</h4>
+                            <p class="text-sm text-slate-400 mt-2">استغلال قوة خوارزميات المنصات الحالية لدفع محتوى الفيديو القصير للوصول لمئات الآلاف من المهتمين محلياً بشكل مجاني بالكامل.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Paid Ads (Meta) -->
+    <section id="ads" class="py-24 px-4 sm:px-6 lg:px-8 reveal">
+        <div class="max-w-7xl mx-auto text-right">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold text-amber-400 tracking-wider uppercase">ثالثاً</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">الإعلانات الممولة (Meta Ads)</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto mt-4 text-sm sm:text-base">تطبيق استراتيجيات تسويقية مكنتني سابقاً من تحقيق أكثر من 1.5 مليون جنيه للبرامج التعليمية.</p>
+            </div>
+
+            <!-- Ad Strategies Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Strategy 1 -->
+                <div class="p-8 rounded-2xl bg-white/5 border border-white/5 space-y-4 hover:-translate-y-2 transition duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-brand-lightBlue/10 text-brand-lightBlue flex items-center justify-center text-xl"><i class="fa-solid fa-crosshairs"></i></div>
+                    <h3 class="text-xl font-bold text-white">تحسين الميزانيات الذكي</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        الدمج الاحترافي لـ <span class="text-amber-400 font-bold">CBO</span> (تحسين ميزانية الحملة) و <span class="text-amber-400 font-bold">ABO</span> (تحسين ميزانية المجموعة) لضمان توجيه الجنيه الإعلاني للمجموعة الإعلانية الأفضل تفاعلاً ومردوداً.
+                    </p>
+                </div>
+
+                <!-- Strategy 2 -->
+                <div class="p-8 rounded-2xl bg-white/5 border border-white/5 space-y-4 hover:-translate-y-2 transition duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl"><i class="fa-solid fa-flask"></i></div>
+                    <h3 class="text-xl font-bold text-white">اختبار A/B Testing المتواصل</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        اختبار دائم لعدة نصوص تسويقية، تصاميم وفيديوهات، وأنواع الجماهير. نوقف الخاسر فوراً ونضاعف الميزانية على الرابح لنوفر في النفقات الإعلانية.
+                    </p>
+                </div>
+
+                <!-- Strategy 3 -->
+                <div class="p-8 rounded-2xl bg-white/5 border border-white/5 space-y-4 hover:-translate-y-2 transition duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-xl"><i class="fa-solid fa-arrows-spin"></i></div>
+                    <h3 class="text-xl font-bold text-white">إعادة الاستهداف الذكي (Retargeting)</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        بناء جماهير مخصصة (Custom Audiences) لكل من تفاعل مع المحتوى المجاني للمركز، ثم توجيه إعلانات البيع المباشر لهم لكونهم بالفعل مهتمين ومؤهلين مسبقاً.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Zayed & October Target Strategy Box -->
+            <div class="mt-12 bg-gradient-to-r from-amber-500/10 to-amber-500/0 border border-amber-500/20 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-2">
+                    <h4 class="text-xl font-bold text-white">تحليل ودراسة المنافسين في الشيخ زايد</h4>
+                    <p class="text-sm text-slate-400 max-w-3xl">سنقوم بمسح كامل وجغرافي للمراكز المشابهة، وتصميم زاوية دخول تسويقية فريدة لمركز ضاد تعزز القوة التنافسية وترفع الرغبة لدى الجماهير المحلية المستهدفة للتعليم والتربية الإسلامية.</p>
+                </div>
+                <div class="shrink-0 py-2 px-6 bg-slate-900 border border-amber-500/30 text-amber-400 rounded-xl font-bold text-sm">
+                    <i class="fa-solid fa-map-location-dot"></i> زايد وأكتوبر ونطاقها
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: KPI Dashboard Mockup -->
+    <section id="kpi" class="py-24 px-4 sm:px-6 lg:px-8 bg-slate-950/40 border-y border-white/5 reveal">
+        <div class="max-w-7xl mx-auto text-right">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold text-amber-400 tracking-wider uppercase">رابعاً</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">الالتقارير والمتابعة المستمرة</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto mt-4 text-sm sm:text-base">ستكون في قلب الحدث عبر تقارير أسبوعية وشهرية توضح العائد والنمو بالتفصيل بالأرقام الفنية والمالية.</p>
+            </div>
+
+            <!-- Interactive Mockup for Dashboard KPIs -->
+            <div class="bg-brand-deepBlue border border-white/10 rounded-3xl overflow-hidden shadow-2xl max-w-5xl mx-auto">
+                <div class="bg-slate-900/80 px-6 py-4 border-b border-white/5 flex justify-between items-center">
+                    <div class="flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                        <span class="w-3 h-3 rounded-full bg-yellow-500"></span>
+                        <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+                    </div>
+                    <span class="text-xs font-semibold text-slate-400 font-mono">Dhad Center Dashboard v1.2</span>
+                </div>
+
+                <div class="p-6 sm:p-10 grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <!-- KPI 1 -->
+                    <div class="p-5 bg-slate-900/50 rounded-2xl border border-white/5 text-center">
+                        <span class="text-sm text-slate-400">تكلفة العميل المحتمل</span>
+                        <div class="text-2xl font-black text-amber-400 mt-2">CPL</div>
+                        <p class="text-xs text-slate-500 mt-1">تكلفة استقطاب تواصل الطالب الواحد</p>
+                    </div>
+                    <!-- KPI 2 -->
+                    <div class="p-5 bg-slate-900/50 rounded-2xl border border-white/5 text-center">
+                        <span class="text-sm text-slate-400">معدل العائد الإعلاني</span>
+                        <div class="text-2xl font-black text-emerald-400 mt-2">ROAS</div>
+                        <p class="text-xs text-slate-500 mt-1">حساب الأرباح المحققة مقابل الصرف</p>
+                    </div>
+                    <!-- KPI 3 -->
+                    <div class="p-5 bg-slate-900/50 rounded-2xl border border-white/5 text-center">
+                        <span class="text-sm text-slate-400">معدل التحويل المباشر</span>
+                        <div class="text-2xl font-black text-slate-200 mt-2">CR %</div>
+                        <p class="text-xs text-slate-500 mt-1">نسبة المهتمين الذين تحولوا لاشتراك فعلي</p>
+                    </div>
+                    <!-- KPI 4 -->
+                    <div class="p-5 bg-slate-900/50 rounded-2xl border border-white/5 text-center">
+                        <span class="text-sm text-slate-400">التفاعل العضوي والانتشار</span>
+                        <div class="text-2xl font-black text-brand-lightBlue mt-2">Reach</div>
+                        <p class="text-xs text-slate-500 mt-1">حجم انتشار الاسم الطبيعي دون دفع إعلاني</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900/40 p-4 border-t border-white/5 text-center text-xs text-slate-400">
+                    <i class="fa-solid fa-circle-nodes text-emerald-400 animate-pulse"></i> المتابعة عبر تقارير تفاعلية على Google Looker Studio ترسل لك دورياً.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Financial Offer -->
+    <section id="pricing" class="py-24 px-4 sm:px-6 lg:px-8 reveal">
+        <div class="max-w-7xl mx-auto text-right">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold text-amber-400 tracking-wider uppercase">خامساً</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">العرض المالي المرن والباقات</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto mt-4 text-sm sm:text-base">لقد صممت لك عروضاً وباقات ممتازة تمنحك أفضل قيمة لتأسيس الإطلاق بنجاح.</p>
+            </div>
+
+            <!-- Tabs buttons -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button onclick="switchTab('tab-tasks')" id="btn-tab-tasks" class="px-6 py-3 rounded-xl font-bold text-sm transition-all duration-300 bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/20 border border-amber-500">
+                    <i class="fa-solid fa-list-check ml-1"></i> نظام المهام المنفصلة (By Task)
+                </button>
+                <button onclick="switchTab('tab-job')" id="btn-tab-job" class="px-6 py-3 rounded-xl font-bold text-sm transition-all duration-300 bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10">
+                    <i class="fa-solid fa-briefcase ml-1"></i> نظام التعاقد الوظيفي
+                </button>
+                <button onclick="switchTab('tab-packages')" id="btn-tab-packages" class="px-6 py-3 rounded-xl font-bold text-sm transition-all duration-300 bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10">
+                    <i class="fa-solid fa-gem ml-1"></i> نظام الباقات الشهرية
+                </button>
+            </div>
+
+            <!-- Tab Content Wrapper -->
+            <div class="max-w-5xl mx-auto">
+                
+                <!-- Tab 1: Tasks -->
+                <div id="tab-tasks" class="tab-content block space-y-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Card 1 -->
+                        <div class="p-8 rounded-2xl bg-brand-deepBlue/70 border-2 border-white/5 hover:border-amber-500/30 transition-all duration-300 relative overflow-hidden flex flex-col justify-between">
+                            <span class="absolute top-4 left-4 text-xs px-3 py-1 bg-amber-500/10 text-amber-400 font-bold rounded-full">خصم يتجاوز 50%</span>
+                            <div class="space-y-4">
+                                <h3 class="text-xl font-black text-white">الخطة التسويقية السنوية المتكاملة</h3>
+                                <p class="text-sm text-slate-400 leading-relaxed">
+                                    تأسيس خطة متكاملة مخصصة لمركز ضاد للعمل عليها لمدة سنة كاملة من قِبل أي متخصص آخر دون الحاجة للاستشارات. تشمل دراسة المنافسين وتحديد الجمهور والقنوات بدقة بالغة.
+                                </p>
+                                <div class="flex items-baseline gap-2 pt-4">
+                                    <span class="text-3xl font-black text-amber-400">6,000 ج.م</span>
+                                    <span class="text-sm text-slate-500 line-through">13,000 ج.م</span>
+                                    <span class="text-xs text-slate-400">تُدفع لمرة واحدة</span>
+                                </div>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-white/5">
+                                <button onclick="selectOffer('خطة تسويقية سنوية منفصلة', 6000)" class="w-full py-3 bg-white/5 hover:bg-amber-500 hover:text-slate-950 font-bold rounded-xl transition duration-300 text-center text-sm">
+                                    اختيار الخدمة والتواصل
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="p-8 rounded-2xl bg-brand-deepBlue/70 border-2 border-white/5 hover:border-amber-500/30 transition-all duration-300 relative overflow-hidden flex flex-col justify-between">
+                            <div class="space-y-4">
+                                <h3 class="text-xl font-black text-white">إعداد وإطلاق حملة إعلانية واحدة</h3>
+                                <p class="text-sm text-slate-400 leading-relaxed">
+                                    القيام بتهيئة الحملة كاملة، تحديد الجماهير وإطلاقها، مع استمرارية تعديل الأداء وتحسينه عبر A/B Testing لتقليل تكلفة الاتصال وضمان أفضل نتائج.
+                                </p>
+                                <div class="flex items-baseline gap-2 pt-4">
+                                    <span class="text-3xl font-black text-amber-400">1,500 ج.م</span>
+                                    <span class="text-xs text-slate-400">لكل حملة إعلانية</span>
+                                </div>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-white/5">
+                                <button onclick="selectOffer('حملة إعلانية منفصلة واحدة', 1500)" class="w-full py-3 bg-white/5 hover:bg-amber-500 hover:text-slate-950 font-bold rounded-xl transition duration-300 text-center text-sm">
+                                    اختيار الخدمة والتواصل
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Job -->
+                <div id="tab-job" class="tab-content hidden space-y-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Remote Part-Time -->
+                        <div class="p-8 rounded-2xl bg-brand-deepBlue/70 border-2 border-white/5 hover:border-amber-500/30 transition-all duration-300 relative flex flex-col justify-between">
+                            <div class="space-y-4">
+                                <span class="text-xs text-amber-400 font-bold block uppercase tracking-wider">عمل جزئي عن بعد</span>
+                                <h3 class="text-2xl font-black text-white">Part-time Remote</h3>
+                                <p class="text-sm text-slate-400 leading-relaxed">
+                                    التخطيط وكتابة المحتوى، مع الجدولة الدقيقة والنشر الممنهج لجميع المنشورات ومقاطع الريلز، مضافاً إليها إدارة وإطلاق الحملات الإعلانية الممولة مع تقارير شاملة.
+                                </p>
+                                <ul class="space-y-2 text-xs text-slate-300 pt-2">
+                                    <li><i class="fa-solid fa-check text-emerald-400 ml-2"></i> خطة المحتوى والجدولة والنشر</li>
+                                    <li><i class="fa-solid fa-check text-emerald-400 ml-2"></i> كتابة النصوص التسويقية</li>
+                                    <li><i class="fa-solid fa-check text-emerald-400 ml-2"></i> إدارة الإعلانات والتقارير الأسبوعية</li>
+                                </ul>
+                                <div class="flex items-baseline gap-2 pt-4">
+                                    <span class="text-3xl font-black text-amber-400">8,000 ج.م</span>
+                                    <span class="text-xs text-slate-400">شهرياً</span>
+                                </div>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-white/5">
+                                <button onclick="selectOffer('عمل جزئي عن بعد (Part-Time)', 8000)" class="w-full py-3 bg-white/5 hover:bg-amber-500 hover:text-slate-950 font-bold rounded-xl transition duration-300 text-center text-sm">
+                                    اختيار التعاقد والتواصل
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Remote Full-Time -->
+                        <div class="p-8 rounded-2xl bg-gradient-to-tr from-brand-deepBlue to-brand-blue border-2 border-amber-500/30 hover:border-amber-500 transition-all duration-300 relative flex flex-col justify-between shadow-xl">
+                            <span class="absolute top-4 left-4 text-xs px-3 py-1 bg-amber-500 text-slate-950 font-bold rounded-full">الأعلى طلباً وتفرغاً</span>
+                            <div class="space-y-4">
+                                <span class="text-xs text-amber-400 font-bold block uppercase tracking-wider">تفرغ وإدارة كاملة</span>
+                                <h3 class="text-2xl font-black text-white">Full-time Remote</h3>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    تفرغ كامل ومستمر لإدارة المنصات لحظة بلحظة، قيادة وإشراف على المصممين والمخرجين، إدارة إعلانية متكاملة ومكثفة مع استراتيجيات تحويل متقدمة ومتابعة مباشرة.
+                                </p>
+                                <ul class="space-y-2 text-xs text-slate-200 pt-2">
+                                    <li><i class="fa-solid fa-check text-emerald-400 ml-2"></i> تفرغ كامل للمنصات الرقمية</li>
+                                    <li><i class="fa-solid fa-check text-emerald-400 ml-2"></i> التنسيق مع فريق التصميم وصناعة المونتاج</li>
+                                    <li><i class="fa-solid fa-check text-emerald-400 ml-2"></i> إدارة الميزانيات الإعلانية لحظياً</li>
+                                    <li><i class="fa-solid fa-check text-emerald-400 ml-2"></i> تقارير وتحليلات أسبوعية معمقة</li>
+                                </ul>
+                                <div class="flex items-baseline gap-2 pt-4">
+                                    <span class="text-3xl font-black text-amber-400">13,000 ج.م</span>
+                                    <span class="text-xs text-slate-300">شهرياً</span>
+                                </div>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-white/5">
+                                <button onclick="selectOffer('عمل كامل عن بعد (Full-Time)', 13000)" class="w-full py-3 bg-gradient-to-l from-amber-500 to-amber-400 text-slate-950 font-extrabold rounded-xl hover:shadow-lg hover:shadow-amber-500/20 transition duration-300 text-center text-sm">
+                                    اختيار التفرغ والتواصل
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 3: Packages -->
+                <div id="tab-packages" class="tab-content hidden space-y-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Package 1 -->
+                        <div class="p-8 rounded-2xl bg-brand-deepBlue/70 border-2 border-white/5 hover:border-amber-500/30 transition-all duration-300 relative flex flex-col justify-between">
+                            <div class="space-y-4">
+                                <h3 class="text-xl font-black text-white">الباقة الأولى (إدارة السوشيال ميديا فقط)</h3>
+                                <p class="text-sm text-slate-400 leading-relaxed">
+                                    التركيز الأساسي على صناعة المحتوى، كتابة الـ Copywriting الإبداعي والجدولة والنشر للبوستات والريلز ومتابعة مبدئية تفاعلية للتعليقات.
+                                </p>
+                                <div class="bg-white/5 p-4 rounded-xl space-y-2">
+                                    <div class="flex justify-between text-xs text-slate-400">
+                                        <span>التكلفة الشهرية:</span>
+                                        <span class="text-amber-400 font-bold">6,000 ج.م / شهر</span>
+                                    </div>
+                                    <div class="flex justify-between text-xs text-emerald-400">
+                                        <span>خصم الربع سنوي:</span>
+                                        <span class="font-bold">16,000 ج.م <span class="text-[10px] text-slate-500 line-through">18,000</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-white/5">
+                                <button onclick="selectOffer('الباقة الأولى (إدارة السوشيال ميديا)', 6000)" class="w-full py-3 bg-white/5 hover:bg-amber-500 hover:text-slate-950 font-bold rounded-xl transition duration-300 text-center text-sm">
+                                    اختيار الباقة والتواصل
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Package 2 -->
+                        <div class="p-8 rounded-2xl bg-gradient-to-tr from-brand-deepBlue to-brand-blue border-2 border-amber-500/30 hover:border-amber-500 transition-all duration-300 relative flex flex-col justify-between shadow-xl">
+                            <span class="absolute top-4 left-4 text-xs px-3 py-1 bg-amber-500 text-slate-950 font-bold rounded-full">الباقة الشاملة للإطلاق</span>
+                            <div class="space-y-4">
+                                <h3 class="text-xl font-black text-white">الباقة الثانية (الشاملة بالكامل)</h3>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    تدمج الباقة الأولى بالكامل بالإضافة لإطلاق وإدارة إعلانات Meta الممولة واختبارات الأداء المتعددة وإعادة الاستهداف والتقارير التفصيلية المكتوبة والمرئية.
+                                </p>
+                                <div class="bg-white/5 p-4 rounded-xl space-y-2">
+                                    <div class="flex justify-between text-xs text-slate-300">
+                                        <span>التكلفة الشهرية:</span>
+                                        <span class="text-amber-400 font-bold">10,000 ج.م / شهر</span>
+                                    </div>
+                                    <div class="flex justify-between text-xs text-emerald-400">
+                                        <span>خصم الربع سنوي:</span>
+                                        <span class="font-bold">27,000 ج.م <span class="text-[10px] text-slate-500 line-through">30,000</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-white/5">
+                                <button onclick="selectOffer('الباقة الثانية الشاملة (إدارة + إعلانات)', 10000)" class="w-full py-3 bg-gradient-to-l from-amber-500 to-amber-400 text-slate-950 font-extrabold rounded-xl hover:shadow-lg hover:shadow-amber-500/20 transition duration-300 text-center text-sm">
+                                    اختيار الباقة والتواصل
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Notes Section -->
+            <div class="mt-12 max-w-3xl mx-auto p-6 bg-slate-900/50 border border-white/5 rounded-2xl text-center">
+                <p class="text-xs text-slate-400 leading-relaxed">
+                    <i class="fa-solid fa-circle-info text-amber-400 ml-1"></i> الأسعار السابقة خاصة بالخدمات الإدارية، التخطيطية، إدارة المنصات، وصياغة النصوص؛ ولا تشمل الميزانيات المدفوعة للمنصات الإعلانية (Ad Spend) أو تكاليف المصمم الجرافيكي ومخرجي الفيديوهات (إن وجدت).
+                </p>
+            </div>
+
+            <!-- Custom Budget & Value Calculator Tool -->
+            <div class="mt-16 bg-gradient-to-tr from-brand-deepBlue/80 to-brand-blue/30 border border-white/10 rounded-3xl p-8 max-w-4xl mx-auto">
+                <div class="text-center mb-6">
+                    <h4 class="text-xl font-bold text-white">احسب باقتك والخصم التقديري</h4>
+                    <p class="text-xs text-slate-400 mt-1">امزج الخدمات معاً لتشاهد كيف سنصمم لك ميزانية متزنة ورصينة لمرحلة الانطلاق</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <!-- Calculator Inputs -->
+                    <div class="space-y-4">
+                        <label class="block text-sm font-semibold text-slate-300">حدد الخدمات الإضافية الراغب بها:</label>
+                        
+                        <div class="space-y-3">
+                            <label class="flex items-center gap-3 p-3 bg-slate-900/40 border border-white/5 rounded-xl cursor-pointer hover:bg-slate-900/80 transition">
+                                <input type="checkbox" id="calc-strat" onchange="calculateBudget()" class="w-4 h-4 text-amber-500 bg-slate-950 rounded border-white/10 focus:ring-amber-500 focus:ring-2" checked>
+                                <span class="text-xs sm:text-sm text-slate-300">الخطة التسويقية السنوية (بخصم 50% = 6,000 ج.م)</span>
+                            </label>
+                            
+                            <label class="flex items-center gap-3 p-3 bg-slate-900/40 border border-white/5 rounded-xl cursor-pointer hover:bg-slate-900/80 transition">
+                                <input type="checkbox" id="calc-sm" onchange="calculateBudget()" class="w-4 h-4 text-amber-500 bg-slate-950 rounded border-white/10 focus:ring-amber-500 focus:ring-2">
+                                <span class="text-xs sm:text-sm text-slate-300">إدارة السوشيال ميديا فقط (6,000 ج.م / شهرياً)</span>
+                            </label>
+
+                            <label class="flex items-center gap-3 p-3 bg-slate-900/40 border border-white/5 rounded-xl cursor-pointer hover:bg-slate-900/80 transition">
+                                <input type="checkbox" id="calc-full" onchange="calculateBudget()" class="w-4 h-4 text-amber-500 bg-slate-950 rounded border-white/10 focus:ring-amber-500 focus:ring-2">
+                                <span class="text-xs sm:text-sm text-slate-300">باقة الإعلانات الممولة والتقارير (+4,000 ج.م / شهرياً)</span>
+                            </label>
+
+                            <div class="space-y-2 pt-2">
+                                <div class="flex justify-between text-xs text-slate-400">
+                                    <span>أو اختر عقد عمل كامل بدلاً مما سبق:</span>
+                                </div>
+                                <select id="calc-select-job" onchange="calculateBudget()" class="w-full bg-slate-950 border border-white/10 rounded-xl p-3 text-xs sm:text-sm text-slate-200 focus:border-amber-500 focus:ring-0">
+                                    <option value="none">-- تخطي باقات العمل الشهرية المنفصلة --</option>
+                                    <option value="part">عمل جزئي عن بُعد متكامل (8,000 ج.م / شهرياً)</option>
+                                    <option value="full">عمل كامل عن بُعد مخصص (13,000 ج.م / شهرياً)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Calculator Results Output -->
+                    <div class="p-6 bg-slate-950/80 border border-white/10 rounded-2xl text-center space-y-4">
+                        <span class="text-xs text-slate-400 tracking-wider">القيمة الإجمالية المقدرة للتأسيس</span>
+                        
+                        <div class="space-y-1">
+                            <div id="calc-total-display" class="text-4xl font-black text-amber-400">6,000 ج.م</div>
+                            <div id="calc-discount-display" class="text-xs text-emerald-400 font-bold">تم توفير 7,000 جنيه من القيمة الأصلية للخطة!</div>
+                        </div>
+
+                        <p id="calc-summary-text" class="text-xs text-slate-400 leading-relaxed">
+                            البدء بتصميم الخطة السنوية لمركز ضاد لضمان المضي قدماً على حجر أساس تسويقي متين وقائم على علم ومعرفة.
+                        </p>
+
+                        <button onclick="bookCalculatedOption()" class="w-full py-3 bg-gradient-to-l from-amber-500 to-amber-400 text-slate-950 font-extrabold rounded-xl shadow-md hover:shadow-amber-500/20 transition duration-300 text-sm">
+                            تأكيد واختيار هذه التوليفة
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Section 6: Direct Contact Channels (Updated - No Forms) -->
+    <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8 bg-slate-950/40 border-t border-amber-500/10 transition-all duration-500 reveal">
+        <div class="max-w-4xl mx-auto text-right">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold text-amber-400 tracking-wider uppercase">تواصل فوري مباشر</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">دعنا نضع حجر الأساس للنجاح اليوم</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto mt-4 text-sm sm:text-base">بلمسة واحدة، يمكنك إرسال بريد إلكتروني أو التواصل المباشر معي عبر الهاتف أو الواتساب لمناقشة العرض المختار.</p>
+            </div>
+
+            <!-- Selected Offer Alert Bar (Reactive Highlight) -->
+            <div id="selected-offer-bar" class="hidden mb-10 p-5 bg-amber-500/10 border border-amber-500/30 rounded-2xl text-center">
+                <p class="text-sm text-slate-200">
+                    الخيار المختار حالياً: <span id="selected-offer-badge" class="font-extrabold text-amber-400">خطة تسويقية سنوية منفصلة (6,000 ج.م)</span>
+                </p>
+                <p class="text-xs text-slate-400 mt-1">سيتم إرفاق هذا الاختيار تلقائياً في نص الرسالة عند ضغطك على قنوات الاتصال أدناه.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Card 1: Telephone / WhatsApp -->
+                <div class="p-8 rounded-3xl bg-gradient-to-b from-brand-deepBlue to-brand-blue/40 border border-white/10 hover:border-amber-500/30 transition-all duration-300 relative overflow-hidden group flex flex-col justify-between space-y-6">
+                    <div class="absolute -left-10 -bottom-10 text-slate-800/10 text-9xl pointer-events-none select-none">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-2xl">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">اتصال هاتفي أو واتساب مباشر</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            تواصل معي في أي وقت لمكالمة سريعة أو محادثة فورية مجهزة بتفاصيل العرض. تواجدي في السادس من أكتوبر يسهل اللقاءات الشخصية.
+                        </p>
+                        <div class="text-xl font-mono font-bold text-amber-400 tracking-wider">01033869376</div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 pt-4">
+                        <a id="btn-call" href="tel:01033869376" class="py-3 px-4 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black rounded-xl text-center text-xs sm:text-sm shadow-md hover:shadow-amber-500/10 transition">
+                            <i class="fa-solid fa-phone-flip ml-1"></i> اتصال مباشر
+                        </a>
+                        <a id="btn-whatsapp" href="https://wa.me/201033869376" target="_blank" class="py-3 px-4 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-center text-xs sm:text-sm shadow-md transition">
+                            <i class="fa-brands fa-whatsapp ml-1"></i> واتساب سريع
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Email -->
+                <div class="p-8 rounded-3xl bg-gradient-to-b from-brand-deepBlue to-brand-blue/40 border border-white/10 hover:border-amber-500/30 transition-all duration-300 relative overflow-hidden group flex flex-col justify-between space-y-6">
+                    <div class="absolute -left-10 -bottom-10 text-slate-800/10 text-9xl pointer-events-none select-none">
+                        <i class="fa-regular fa-envelope"></i>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-2xl">
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">إرسال بريد إلكتروني رسمي</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            إذا كنت تفضل استلام مسودة العقد المبدئي أو مناقشة الخطة عبر المراسلات الرسمية المباشرة.
+                        </p>
+                        <div class="text-sm sm:text-base font-mono font-bold text-amber-400 break-all">abdalrahman2610@gmail.com</div>
+                    </div>
+
+                    <div class="pt-4">
+                        <a id="btn-email" href="mailto:abdalrahman2610@gmail.com" class="block w-full py-3 bg-white/5 hover:bg-white/10 border border-white/10 text-white font-bold rounded-xl text-center text-xs sm:text-sm transition">
+                            <i class="fa-solid fa-envelope-open-text ml-1"></i> فتح تطبيق البريد المباشر
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Extra Support text -->
+            <div class="text-center pt-10 text-xs text-slate-500">
+                ملاحظة: يمكنك نقر أي زر مباشرة لبدء المراسلة والتفاوض. أهلاً بك دائماً يا أستاذ أحمد.
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 border-t border-white/5 py-12 px-4 text-center text-xs text-slate-400">
+        <div class="max-w-4xl mx-auto space-y-4">
+            <p class="font-serif text-lg text-amber-400 font-bold">"بناء الوعي بالأصالة الرقمية والتربية الإسلامية الرصينة"</p>
+            <p>جميع الحقوق محفوظة لـ مركز ضاد © 2026 | أخصائي التسويق الرقمي وإدارة الحملات التعليمية</p>
+        </div>
+    </footer>
+
+    <!-- JS Scripts for animations and interactive budget calculator -->
+    <script>
+        // Reveal elements on scroll
+        function revealOnScroll() {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(element => {
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        }
+        
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Initialize and listen to scroll
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', () => {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(el => el.classList.add('active'));
+        });
+
+        // Tab selection logic
+        function switchTab(tabId) {
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => {
+                content.classList.add('hidden');
+                content.classList.remove('block');
+            });
+
+            const activeContent = document.getElementById(tabId);
+            activeContent.classList.remove('hidden');
+            activeContent.classList.add('block');
+
+            const buttons = [
+                { id: 'btn-tab-tasks', active: tabId === 'tab-tasks' },
+                { id: 'btn-tab-job', active: tabId === 'tab-job' },
+                { id: 'btn-tab-packages', active: tabId === 'tab-packages' }
+            ];
+
+            buttons.forEach(btn => {
+                const element = document.getElementById(btn.id);
+                if (btn.active) {
+                    element.className = "px-6 py-3 rounded-xl font-bold text-sm transition-all duration-300 bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/20 border border-amber-500";
+                } else {
+                    element.className = "px-6 py-3 rounded-xl font-bold text-sm transition-all duration-300 bg-white/5 text-slate-300 hover:bg-white/10 border border-white/10";
+                }
+            });
+        }
+
+        // Selection shortcut to contact section
+        function selectOffer(name, price) {
+            const formattedPrice = typeof price === 'number' ? `${price.toLocaleString('ar-EG')} ج.م` : price;
+            const fullSelectionText = `${name} (${formattedPrice})`;
+
+            // Update Selected Offer Bar
+            const bar = document.getElementById('selected-offer-bar');
+            const badge = document.getElementById('selected-offer-badge');
+            
+            bar.classList.remove('hidden');
+            badge.innerText = fullSelectionText;
+
+            // Generate Pre-filled message templates
+            updateContactTemplates(name, formattedPrice);
+
+            // Scroll to Contact
+            const contactSection = document.getElementById('contact');
+            contactSection.scrollIntoView({ behavior: 'smooth' });
+            
+            // Add custom visual glow to contact section
+            contactSection.classList.add('border-amber-500/40');
+            setTimeout(() => {
+                contactSection.classList.remove('border-amber-500/40');
+            }, 2000);
+        }
+
+        // Interactive Budget Calculator Logic
+        function calculateBudget() {
+            const stratCheck = document.getElementById('calc-strat').checked;
+            const smCheck = document.getElementById('calc-sm').checked;
+            const fullCheck = document.getElementById('calc-full').checked;
+            const jobSelect = document.getElementById('calc-select-job').value;
+
+            let total = 0;
+            let summary = "";
+            let discount = 0;
+
+            if (jobSelect === 'none') {
+                if (stratCheck) {
+                    total += 6000;
+                    discount += 7000;
+                    summary += "الخطة السنوية المتكاملة بخصم 50% ";
+                }
+                if (smCheck) {
+                    total += 6000;
+                    summary += (summary ? " + " : "") + "إدارة السوشيال ميديا فقط (شهرياً) ";
+                }
+                if (fullCheck) {
+                    total += 4000;
+                    summary += (summary ? " + " : "") + "الحملات الإعلانية المتقدمة والتقارير ";
+                }
+                
+                if (smCheck && fullCheck) {
+                    summary = "الباقة الثانية الشاملة المتكاملة (شهرياً) " + (stratCheck ? "+ الخطة السنوية" : "");
+                }
+            } else if (jobSelect === 'part') {
+                total += 8000;
+                summary = "تعاقد جزئي شهري متكامل عن بُعد (Part-Time)";
+                if (stratCheck) {
+                    total += 6000;
+                    discount += 7000;
+                    summary += " + الخطة السنوية الأولى";
+                }
+            } else if (jobSelect === 'full') {
+                total += 13000;
+                summary = "تعاقد كامل مخصص شهرياً (Full-Time Remote)";
+                if (stratCheck) {
+                    total += 6000;
+                    discount += 7000;
+                    summary += " + الخطة السنوية الأولى";
+                }
+            }
+
+            const totalDisplay = document.getElementById('calc-total-display');
+            const discountDisplay = document.getElementById('calc-discount-display');
+            const summaryText = document.getElementById('calc-summary-text');
+
+            const formattedTotal = `${total.toLocaleString('ar-EG')} ج.م`;
+            totalDisplay.innerText = formattedTotal;
+            summaryText.innerText = summary || "يرجى اختيار أحد الباقات أو الخدمات للبدء بتسعيرها الفوري.";
+            
+            if (discount > 0) {
+                discountDisplay.innerText = `توفير مذهل بقيمة ${discount.toLocaleString('ar-EG')} جنيه على تكاليف التأسيس والتجهيز!`;
+                discountDisplay.classList.remove('hidden');
+            } else {
+                discountDisplay.classList.add('hidden');
+            }
+        }
+
+        function bookCalculatedOption() {
+            const summaryText = document.getElementById('calc-summary-text').innerText;
+            const totalText = document.getElementById('calc-total-display').innerText;
+            selectOffer(summaryText, totalText);
+        }
+
+        // Dynamically update Contact buttons templates (Mail and WhatsApp)
+        function updateContactTemplates(offerName, offerPrice) {
+            const defaultIntro = "السلام عليكم ورحمة الله وبركاته أستاذ عبد الرحمن،\n\nأهلاً بك. قرأت عرضك الفني والمالي الممتاز لمركز ضاد ومتحمس للبدء.\n\nلقد حددت الخيار التالي لمناقشته والبدء فوراً بوضع حجر الأساس لـ مركز ضاد:\n";
+            const offerDetail = `- الخدمة/الباقة: ${offerName}\n- الميزانية المقدرة: ${offerPrice}\n\nدعنا نرتب موعداً لمكالمة هاتفية أو اجتماع لمناقشة التفاصيل.`;
+            
+            const fullMessage = defaultIntro + offerDetail;
+
+            // Update WhatsApp link
+            const encodedWhatsappText = encodeURIComponent(fullMessage);
+            const waButton = document.getElementById('btn-whatsapp');
+            waButton.href = `https://wa.me/201033869376?text=${encodedWhatsappText}`;
+
+            // Update Email link
+            const emailSubject = encodeURIComponent("بخصوص العرض الفني والمالي لمركز ضاد - الأستاذ أحمد");
+            const encodedEmailBody = encodeURIComponent(fullMessage);
+            const emailButton = document.getElementById('btn-email');
+            emailButton.href = `mailto:abdalrahman2610@gmail.com?subject=${emailSubject}&body=${encodedEmailBody}`;
+        }
+
+        // Set initial calculated budget output on render
+        calculateBudget();
+    </script>
+</body>
+</html>
+
